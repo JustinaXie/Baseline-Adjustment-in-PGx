@@ -1,6 +1,11 @@
 # =============================================================================
 # 02_submit_all_settings.R
-#
+# This is an example for parallel computing on HPC. All computations were 
+# performed on a virtual machine in an institutional high-performance computing 
+# environment (virtual CPUs on an Intel Xeon Gold 6240 2.60 GHz processor 
+# and 62 GB RAM, 64-bit Linux). 
+# please refer to core functions in 01_simulate_one_setting.R if you don't need 
+# to set multiple settings.
 # Submits one 01_simulate_one_setting.R job per cell of the parameter grid:
 #   sample size x beta_G0 x beta_G x beta_Y0
 # as defined in config.R. With the grid in the manuscript this is
